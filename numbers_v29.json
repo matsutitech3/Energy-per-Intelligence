@@ -1,0 +1,903 @@
+{
+ "J_per_ATP": 1.4892959758715438e-19,
+ "ATP_rest": 444000000.0,
+ "ATP_AP": 120000000.0,
+ "ATP_bouton": 15000.0,
+ "ATP_spike_allin": 448000000.0,
+ "harris_allin": 450000000.0,
+ "ATP_event": 224000.0,
+ "ATP_house": 740000000.0,
+ "ATP_bg": 1184000000.0,
+ "harris_bg": 1200000000.0,
+ "fJ_event": 33.36022985952258,
+ "fJ_release": 24.42445400429332,
+ "fJ_bouton": 2.2339439638073157,
+ "pJ_spike": 17.871551710458526,
+ "pW_rest": 66.12474132869654,
+ "pW_house": 110.20790221449424,
+ "pW_bg": 176.3326435431908,
+ "H_event": 3.3,
+ "H_rest": 2.635135135135135,
+ "nW_price_4Hz": 0.44083160885797695,
+ "nW_cortex": 0.7174999999999999,
+ "nW_brain": 0.276955,
+ "price_over_cortex": 0.6143994548543233,
+ "layers": [
+  {
+   "name": "conv1",
+   "width": 32,
+   "c_in": 3,
+   "c_out": 64,
+   "units": 65536,
+   "links": 1769472,
+   "links_in": 1696512,
+   "source": "input",
+   "fanout": 576.0
+  },
+  {
+   "name": "conv2",
+   "width": 32,
+   "c_in": 64,
+   "c_out": 64,
+   "units": 65536,
+   "links": 37748736,
+   "links_in": 36192256,
+   "source": "layer",
+   "fanout": 288.0
+  },
+  {
+   "name": "conv3",
+   "width": 16,
+   "c_in": 64,
+   "c_out": 128,
+   "units": 32768,
+   "links": 18874368,
+   "links_in": 17334272,
+   "source": "pooled",
+   "fanout": 1152.0
+  },
+  {
+   "name": "conv4",
+   "width": 16,
+   "c_in": 128,
+   "c_out": 128,
+   "units": 32768,
+   "links": 37748736,
+   "links_in": 34668544,
+   "source": "layer",
+   "fanout": 576.0
+  },
+  {
+   "name": "conv5",
+   "width": 8,
+   "c_in": 128,
+   "c_out": 256,
+   "units": 16384,
+   "links": 18874368,
+   "links_in": 15859712,
+   "source": "pooled",
+   "fanout": 2304.0
+  },
+  {
+   "name": "conv6",
+   "width": 8,
+   "c_in": 256,
+   "c_out": 256,
+   "units": 16384,
+   "links": 37748736,
+   "links_in": 31719424,
+   "source": "layer",
+   "fanout": 2304.0
+  },
+  {
+   "name": "conv7",
+   "width": 8,
+   "c_in": 256,
+   "c_out": 256,
+   "units": 16384,
+   "links": 37748736,
+   "links_in": 31719424,
+   "source": "layer",
+   "fanout": 1152.0
+  },
+  {
+   "name": "conv8",
+   "width": 4,
+   "c_in": 256,
+   "c_out": 512,
+   "units": 8192,
+   "links": 18874368,
+   "links_in": 13107200,
+   "source": "pooled",
+   "fanout": 4608.0
+  },
+  {
+   "name": "conv9",
+   "width": 4,
+   "c_in": 512,
+   "c_out": 512,
+   "units": 8192,
+   "links": 37748736,
+   "links_in": 26214400,
+   "source": "layer",
+   "fanout": 4608.0
+  },
+  {
+   "name": "conv10",
+   "width": 4,
+   "c_in": 512,
+   "c_out": 512,
+   "units": 8192,
+   "links": 37748736,
+   "links_in": 26214400,
+   "source": "layer",
+   "fanout": 1152.0
+  },
+  {
+   "name": "conv11",
+   "width": 2,
+   "c_in": 512,
+   "c_out": 512,
+   "units": 2048,
+   "links": 9437184,
+   "links_in": 4194304,
+   "source": "pooled",
+   "fanout": 4608.0
+  },
+  {
+   "name": "conv12",
+   "width": 2,
+   "c_in": 512,
+   "c_out": 512,
+   "units": 2048,
+   "links": 9437184,
+   "links_in": 4194304,
+   "source": "layer",
+   "fanout": 4608.0
+  },
+  {
+   "name": "conv13",
+   "width": 2,
+   "c_in": 512,
+   "c_out": 512,
+   "units": 2048,
+   "links": 9437184,
+   "links_in": 4194304,
+   "source": "layer",
+   "fanout": 128.0
+  },
+  {
+   "name": "dense",
+   "width": 1,
+   "c_in": 512,
+   "c_out": 512,
+   "units": 512,
+   "links": 262144,
+   "links_in": 262144,
+   "source": "pooled",
+   "fanout": 10.0
+  },
+  {
+   "name": "readout",
+   "width": 1,
+   "c_in": 512,
+   "c_out": 10,
+   "units": 10,
+   "links": 5120,
+   "links_in": 5120,
+   "source": "layer",
+   "fanout": 0.0
+  }
+ ],
+ "conv_units": 276480,
+ "neurons": 277002,
+ "connections": 313463808,
+ "connections_in_image": 247576320,
+ "weights": 14977728,
+ "input_units": 3072,
+ "v28": {
+  "neurons": 276490,
+  "connections": 313201664
+ },
+ "fanout_mean": 1131.630125414257,
+ "neuron_fraction": 3.220953488372093e-06,
+ "deliveries": 62692761.6,
+ "deliveries_in_image": 49515263.99999999,
+ "deliveries_input_full": 64108339.199999996,
+ "deliveries_pooled_indep": 88585039.0528,
+ "deliveries_pooled_disjoint": 102486220.80000001,
+ "pooled_links": 66322432,
+ "deliveries_bounds": [
+  0.25260194631464444,
+  2.7547481845176844
+ ],
+ "spikes": 55400.4,
+ "d_in_image_shift_uJ": 0.47132448687606754,
+ "base_rodent": {
+  "spikes": 55400.4,
+  "deliveries": 62692761.6,
+  "boutons": 250771046.4,
+  "releases": 62692761.6,
+  "uJ_bg": 7.3266742390126405,
+  "uJ_rest": 2.74750283962974,
+  "uJ_house": 4.5791713993829,
+  "uJ_axon": 0.5602084654029243,
+  "uJ_release": 1.5312364721013263,
+  "uJ_events": 2.0914449375042503,
+  "uJ_image": 9.41811917651689,
+  "q": 0.9327,
+  "uJ": 10.09769398146981,
+  "uW_bg": 48.84449492675094,
+  "share_bg": 0.777933906090395
+ },
+ "base_human": {
+  "spikes": 55400.4,
+  "deliveries": 62692761.6,
+  "boutons": 250771046.4,
+  "releases": 62692761.6,
+  "uJ_bg": 19.306776710911688,
+  "uJ_rest": 7.2400412665918825,
+  "uJ_house": 12.066735444319804,
+  "uJ_axon": 1.8486879358296502,
+  "uJ_release": 5.053080357934376,
+  "uJ_events": 6.901768293764026,
+  "uJ_image": 26.20854500467571,
+  "q": 0.9327,
+  "uJ": 28.099651554278665,
+  "uW_bg": 128.71184473941125,
+  "share_bg": 0.7366596164520877
+ },
+ "low": {
+  "spikes": 55400.4,
+  "deliveries": 62692761.6,
+  "boutons": 250771046.4,
+  "releases": 62692761.6,
+  "uJ_bg": 4.884449492675094,
+  "uJ_rest": 1.8316685597531601,
+  "uJ_house": 3.0527809329219333,
+  "uJ_axon": 0.5602084654029243,
+  "uJ_release": 1.5312364721013263,
+  "uJ_events": 2.0914449375042503,
+  "uJ_image": 6.975894430179344,
+  "q": 0.9327,
+  "uJ": 7.479247807633048,
+  "uW_bg": 48.84449492675093,
+  "share_bg": 0.7001897092283719
+ },
+ "high": {
+  "spikes": 157891.13999999998,
+  "deliveries": 178674370.56,
+  "boutons": 3573487411.2,
+  "releases": 893371852.8,
+  "uJ_bg": 193.06776710911683,
+  "uJ_rest": 72.40041266591882,
+  "uJ_house": 120.66735444319802,
+  "uJ_axon": 26.34380308557251,
+  "uJ_release": 72.00639510056487,
+  "uJ_events": 98.35019818613738,
+  "uJ_image": 291.4179652952542,
+  "q": 0.9369,
+  "uJ": 311.04489838323644,
+  "uW_bg": 193.06776710911683,
+  "share_bg": 0.6625115473354827
+ },
+ "stress": {
+  "spikes": 157891.13999999998,
+  "deliveries": 178674370.56,
+  "boutons": 14293949644.8,
+  "releases": 3573487411.2,
+  "uJ_bg": 193.06776710911683,
+  "uJ_rest": 72.40041266591882,
+  "uJ_house": 120.66735444319802,
+  "uJ_axon": 105.37521234229004,
+  "uJ_release": 288.0255804022595,
+  "uJ_events": 393.4007927445495,
+  "uJ_image": 586.4685598536664,
+  "q": 0.9369,
+  "uJ": 625.9670827768881,
+  "uW_bg": 193.06776710911683,
+  "share_bg": 0.3292039511159651
+ },
+ "scen": [
+  [
+   "Rodent prices, 100 ms",
+   {
+    "t": 0.1
+   },
+   {
+    "spikes": 55400.4,
+    "deliveries": 62692761.6,
+    "boutons": 250771046.4,
+    "releases": 62692761.6,
+    "uJ_bg": 4.884449492675094,
+    "uJ_rest": 1.8316685597531601,
+    "uJ_house": 3.0527809329219333,
+    "uJ_axon": 0.5602084654029243,
+    "uJ_release": 1.5312364721013263,
+    "uJ_events": 2.0914449375042503,
+    "uJ_image": 6.975894430179344,
+    "q": 0.9327,
+    "uJ": 7.479247807633048,
+    "uW_bg": 48.84449492675093,
+    "share_bg": 0.7001897092283719
+   },
+   "software score known: 93.27%"
+  ],
+  [
+   "Rodent base: 150 ms",
+   {},
+   {
+    "spikes": 55400.4,
+    "deliveries": 62692761.6,
+    "boutons": 250771046.4,
+    "releases": 62692761.6,
+    "uJ_bg": 7.3266742390126405,
+    "uJ_rest": 2.74750283962974,
+    "uJ_house": 4.5791713993829,
+    "uJ_axon": 0.5602084654029243,
+    "uJ_release": 1.5312364721013263,
+    "uJ_events": 2.0914449375042503,
+    "uJ_image": 9.41811917651689,
+    "q": 0.9327,
+    "uJ": 10.09769398146981,
+    "uW_bg": 48.84449492675094,
+    "share_bg": 0.777933906090395
+   },
+   "software score known: 93.27%"
+  ],
+  [
+   "Human base: 150 ms",
+   {
+    "human": true
+   },
+   {
+    "spikes": 55400.4,
+    "deliveries": 62692761.6,
+    "boutons": 250771046.4,
+    "releases": 62692761.6,
+    "uJ_bg": 19.306776710911688,
+    "uJ_rest": 7.2400412665918825,
+    "uJ_house": 12.066735444319804,
+    "uJ_axon": 1.8486879358296502,
+    "uJ_release": 5.053080357934376,
+    "uJ_events": 6.901768293764026,
+    "uJ_image": 26.20854500467571,
+    "q": 0.9327,
+    "uJ": 28.099651554278665,
+    "uW_bg": 128.71184473941125,
+    "share_bg": 0.7366596164520877
+   },
+   "software score known: 93.27%"
+  ],
+  [
+   "Rodent prices, held for the measured decision time",
+   {
+    "t": 1.7850587984260908
+   },
+   {
+    "spikes": 55400.4,
+    "deliveries": 62692761.6,
+    "boutons": 250771046.4,
+    "releases": 62692761.6,
+    "uJ_bg": 87.19029542367532,
+    "uJ_rest": 32.69636078387824,
+    "uJ_house": 54.493934639797075,
+    "uJ_axon": 0.5602084654029243,
+    "uJ_release": 1.5312364721013263,
+    "uJ_events": 2.0914449375042503,
+    "uJ_image": 89.28174036117956,
+    "q": 0.9327,
+    "uJ": 95.72396307620839,
+    "uW_bg": 48.84449492675094,
+    "share_bg": 0.9765747740910568
+   },
+   "software score known: 93.27%"
+  ],
+  [
+   "Human prices, one second, 0.38 spikes, 5 release sites, fixed-sign cells at 1.5",
+   {
+    "human": true,
+    "t": 1.0,
+    "f": 0.38,
+    "sites": 5,
+    "repl": 1.5
+   },
+   {
+    "spikes": 157891.13999999998,
+    "deliveries": 178674370.56,
+    "boutons": 3573487411.2,
+    "releases": 893371852.8,
+    "uJ_bg": 193.06776710911683,
+    "uJ_rest": 72.40041266591882,
+    "uJ_house": 120.66735444319802,
+    "uJ_axon": 26.34380308557251,
+    "uJ_release": 72.00639510056487,
+    "uJ_events": 98.35019818613738,
+    "uJ_image": 291.4179652952542,
+    "q": 0.9369,
+    "uJ": 311.04489838323644,
+    "uW_bg": 193.06776710911683,
+    "share_bg": 0.6625115473354827
+   },
+   "score unknown under release noise and sign constraints"
+  ],
+  [
+   "The same with 20 release sites: a mechanical stress test",
+   {
+    "human": true,
+    "t": 1.0,
+    "f": 0.38,
+    "sites": 20,
+    "repl": 1.5
+   },
+   {
+    "spikes": 157891.13999999998,
+    "deliveries": 178674370.56,
+    "boutons": 14293949644.8,
+    "releases": 3573487411.2,
+    "uJ_bg": 193.06776710911683,
+    "uJ_rest": 72.40041266591882,
+    "uJ_house": 120.66735444319802,
+    "uJ_axon": 105.37521234229004,
+    "uJ_release": 288.0255804022595,
+    "uJ_events": 393.4007927445495,
+    "uJ_image": 586.4685598536664,
+    "q": 0.9369,
+    "uJ": 625.9670827768881,
+    "uW_bg": 193.06776710911683,
+    "share_bg": 0.3292039511159651
+   },
+   "score unknown; no claim of plausibility"
+  ]
+ ],
+ "per_spike_rule": {
+  "spikes": 55400.4,
+  "deliveries": 62692761.6,
+  "boutons": 250771046.4,
+  "releases": 62692761.6,
+  "uJ_bg": 7.3266742390126405,
+  "uJ_rest": 2.74750283962974,
+  "uJ_house": 4.5791713993829,
+  "uJ_axon": 0.9900911133800865,
+  "uJ_release": 1.5312364721013263,
+  "uJ_events": 2.5213275854814126,
+  "uJ_image": 9.848001824494053,
+  "q": 0.9327,
+  "uJ": 10.55859528733146,
+  "uW_bg": 48.84449492675094,
+  "share_bg": 0.7439757190935585
+ },
+ "sens": [
+  [
+   "Human prices in place of rodent",
+   2.7827790786534123,
+   2.7827790786534123
+  ],
+  [
+   "Occupied for one second in place of 150 ms",
+   5.408292134512239,
+   5.408292134512239
+  ],
+  [
+   "Occupied for 480 ms: 15 layers of 16 steps of 2 ms",
+   2.711454593398869,
+   2.711454593398869
+  ],
+  [
+   "5 to 20 release sites per link, each with its bouton",
+   1.8882643756384196,
+   5.219255784282494
+  ],
+  [
+   "5 to 20 vesicles per link at the same boutons",
+   1.6503364178781286,
+   4.0890979849211115
+  ],
+  [
+   "Separate excitatory and inhibitory cells (cells and links replicated)",
+   1.4999999999999998,
+   2.0
+  ],
+  [
+   "0.38 spikes per unit in place of 0.20",
+   1.194480671587725,
+   1.194480671587725
+  ],
+  [
+   "Axon charged per spike in place of per bouton",
+   1.0456442140856563,
+   1.0456442140856563
+  ],
+  [
+   "Deliveries: in-image taps only; pooled sources (independent to disjoint)",
+   0.9533235521158602,
+   1.145967885325268
+  ],
+  [
+   "All spikes in the layers of lowest, or highest, fan-out",
+   0.8340282336224518,
+   1.3896700751308129
+  ],
+  [
+   "Price list rescaled to the measured rate of cortex",
+   1.6276056108108106,
+   1.6276056108108106
+  ],
+  [
+   "Two glial cells per neuron; 30 ATP per glucose",
+   1.0670179547476524,
+   1.0666666666666667
+  ]
+ ],
+ "topdown_uJ": [
+  11.5075633365,
+  29.812340249999995,
+  39.551038065
+ ],
+ "organ_150_J": 3.0,
+ "ventral_mJ": 75.0,
+ "chips": [
+  [
+   "ChewBaccaNN, 22 nm",
+   1.3,
+   0.868,
+   "simulated"
+  ],
+  [
+   "ChewBaccaNN, 22 nm, larger network",
+   7.3,
+   0.915,
+   "simulated"
+  ],
+  [
+   "Bankman et al., 28 nm",
+   3.8,
+   0.8605,
+   "measured"
+  ],
+  [
+   "BinarEye, 28 nm",
+   14.4,
+   0.8605,
+   "measured"
+  ],
+  [
+   "Knag et al., 10 nm",
+   5.2,
+   0.8605,
+   "as listed"
+  ],
+  [
+   "TrueNorth, spiking",
+   163.65092073658928,
+   0.8341,
+   "measured"
+  ],
+  [
+   "Marsellus, 22 nm, 0.5 V",
+   12.0,
+   0.922,
+   "measured, partial boundary"
+  ],
+  [
+   "Marsellus, 22 nm, 0.65 V",
+   20.0,
+   0.922,
+   "measured, partial boundary"
+  ]
+ ],
+ "chips_per_correct": [
+  [
+   "ChewBaccaNN, 22 nm",
+   1.4976958525345623,
+   0.868,
+   "simulated"
+  ],
+  [
+   "ChewBaccaNN, 22 nm, larger network",
+   7.978142076502731,
+   0.915,
+   "simulated"
+  ],
+  [
+   "Bankman et al., 28 nm",
+   4.41603718768158,
+   0.8605,
+   "measured"
+  ],
+  [
+   "BinarEye, 28 nm",
+   16.73445671121441,
+   0.8605,
+   "measured"
+  ],
+  [
+   "Knag et al., 10 nm",
+   6.042998256827426,
+   0.8605,
+   "as listed"
+  ],
+  [
+   "TrueNorth, spiking",
+   196.2006003316021,
+   0.8341,
+   "measured"
+  ],
+  [
+   "Marsellus, 22 nm, 0.5 V",
+   13.015184381778742,
+   0.922,
+   "measured, partial boundary"
+  ],
+  [
+   "Marsellus, 22 nm, 0.65 V",
+   21.691973969631235,
+   0.922,
+   "measured, partial boundary"
+  ]
+ ],
+ "binary_pc": [
+  1.4976958525345623,
+  16.73445671121441
+ ],
+ "measured_pc": [
+  4.41603718768158,
+  196.2006003316021
+ ],
+ "truenorth_uJ": 163.65092073658928,
+ "truenorth_pc": 196.2006003316021,
+ "silicon_adds_uJ": 1.880782848,
+ "ratio": [
+  0.004815047153383177,
+  26.232664751576607
+ ],
+ "ratio_measured": [
+  0.014197426836561096,
+  26.232664751576607
+ ],
+ "ratio_bases": [
+  0.05329944571168577,
+  1.6572552844167852
+ ],
+ "ratio_decades": [
+  -2.317399455506457,
+  1.418842409085357
+ ],
+ "floors": {
+  "0.86": {
+   "machine": [
+    [
+     "ChewBaccaNN, 22 nm",
+     1.5,
+     0.868,
+     "simulated"
+    ],
+    [
+     "ChewBaccaNN, 22 nm, larger network",
+     7.98,
+     0.915,
+     "simulated"
+    ],
+    [
+     "Bankman et al., 28 nm",
+     4.42,
+     0.8605,
+     "measured"
+    ],
+    [
+     "BinarEye, 28 nm",
+     16.73,
+     0.8605,
+     "measured"
+    ],
+    [
+     "Knag et al., 10 nm",
+     6.04,
+     0.8605,
+     "as listed"
+    ],
+    [
+     "Marsellus, 22 nm, 0.5 V",
+     13.02,
+     0.922,
+     "measured, partial boundary"
+    ],
+    [
+     "Marsellus, 22 nm, 0.65 V",
+     21.69,
+     0.922,
+     "measured, partial boundary"
+    ]
+   ],
+   "measured_full": [
+    "Bankman et al., 28 nm",
+    "BinarEye, 28 nm"
+   ],
+   "circuit_by_software_score": true,
+   "ratio_to_bases": [
+    0.05329944571168577,
+    2.148210671608586
+   ]
+  },
+  "0.9": {
+   "machine": [
+    [
+     "ChewBaccaNN, 22 nm, larger network",
+     7.98,
+     0.915,
+     "simulated"
+    ],
+    [
+     "Marsellus, 22 nm, 0.5 V",
+     13.02,
+     0.922,
+     "measured, partial boundary"
+    ],
+    [
+     "Marsellus, 22 nm, 0.65 V",
+     21.69,
+     0.922,
+     "measured, partial boundary"
+    ]
+   ],
+   "measured_full": [],
+   "circuit_by_software_score": true,
+   "ratio_to_bases": [
+    0.2839231675557172,
+    2.148210671608586
+   ]
+  },
+  "0.93": {
+   "machine": [],
+   "measured_full": [],
+   "circuit_by_software_score": true,
+   "ratio_to_bases": null
+  }
+ },
+ "breakeven": {
+  "Bankman et al., 28 nm": {
+   "per_correct": 4.41603718768158,
+   "rodent_s": 0.04150709205790161,
+   "human_s": -0.021621401001964583
+  },
+  "BinarEye, 28 nm": {
+   "per_correct": 16.73445671121441,
+   "rodent_s": 0.2767309367681191,
+   "human_s": 0.06764303237524617
+  },
+  "Marsellus, 22 nm, 0.5 V": {
+   "per_correct": 13.015184381778742,
+   "rodent_s": 0.20571033747915438,
+   "human_s": 0.040691625465587765
+  }
+ },
+ "line": {
+  "rodent": [
+   2.0914449375042503,
+   48.84449492675094
+  ],
+  "human": [
+   6.901768293764026,
+   128.71184473941125
+  ]
+ },
+ "service": {
+  "sustained: one image per 150 ms": {
+   "rodent_uJ": 9.41811917651689,
+   "human_uJ": 26.208545004675713
+  },
+  "one image per second": {
+   "rodent_uJ": 50.93593986425519,
+   "human_uJ": 135.61361303317528
+  },
+  "one image per minute": {
+   "rodent_uJ": 2932.7611405425605,
+   "human_uJ": 7729.612452658439
+  }
+ },
+ "chip_service": {
+  "TrueNorth, spiking": {
+   "fps": 1249,
+   "active_mW": 204.4,
+   "uJ_at_rate": 163.65092073658928,
+   "left_running_uJ": {
+    "sustained: one image per 150 ms": 30660.0,
+    "one image per second": 204400.0,
+    "one image per minute": 12264000.0
+   }
+  },
+  "Marsellus, 22 nm, 0.5 V": {
+   "fps": 1000,
+   "active_mW": 12.0,
+   "uJ_at_rate": 12.0,
+   "left_running_uJ": {
+    "sustained: one image per 150 ms": 1800.0,
+    "one image per second": 12000.0,
+    "one image per minute": 720000.0
+   }
+  }
+ },
+ "rates": {
+  "sustained: one image per 150 ms": 6.666666666666667,
+  "one image per second": 1.0,
+  "one image per minute": 0.016666666666666666
+ },
+ "cifar10h": {
+  "power_W": 20.0,
+  "annotators": 2571,
+  "images": 10000,
+  "attention_checks_excluded": 25710,
+  "all": {
+   "trials": 514200,
+   "accuracy": 0.9487436795021392,
+   "mean_s": 1.9356025126409955,
+   "median_s": 1.483,
+   "s_per_correct": 2.0401743426177217,
+   "J_per_correct": 40.80348685235444
+  },
+  "q": [
+   0.966,
+   1.206,
+   1.483,
+   1.969,
+   3.895,
+   8.244
+  ],
+  "max_s": 7686.536,
+  "le10s": {
+   "trials": 510830,
+   "accuracy": 0.9506411134819803,
+   "mean_s": 1.7850587984260908,
+   "median_s": 1.478,
+   "s_per_correct": 1.8777420554512207,
+   "J_per_correct": 37.55484110902441,
+   "J_per_correct_ci95": [
+    37.1718836314041,
+    37.94691057797398
+   ]
+  },
+  "share_over_10s": 0.0065538700894594015,
+  "fast_quartile": {
+   "trials": 128504,
+   "accuracy": 0.9437138143559733,
+   "mean_s": 1.3597641240739586,
+   "median_s": 1.173,
+   "s_per_correct": 1.440864914117967,
+   "J_per_correct": 28.817298282359342
+  },
+  "participant_median_s": [
+   1.1025,
+   1.2835,
+   1.452,
+   1.66625,
+   2.11375
+  ]
+ },
+ "out_of_scope": {
+  "J_per_correct": 37.55484110902441,
+  "J_all": 40.80348685235444,
+  "psi_measured": [
+   1.1758902600230701e-07,
+   5.224375727273552e-06
+  ],
+  "decades": [
+   -6.929633206908066,
+   -5.281965596967707
+  ],
+  "organ_over_chips": [
+   191410.4291503304,
+   8504194.940609345
+  ]
+ },
+ "nW_circuit_neuron": 0.2266678983428974,
+ "nW_brain_mean": 0.23255813953488372,
+ "organ_over_circuit_150": 318534.93715392676,
+ "ventral_over_circuit": 7963.373428848169,
+ "gap150": [
+  208333.33333333334,
+  2307692.3076923075,
+  18331.70254403131
+ ],
+ "t0": 0.15,
+ "f0": 0.2
+}

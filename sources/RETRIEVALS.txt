@@ -1,0 +1,238 @@
+Retrieval record for dynamic or dated sources (paper v9, 24 November 2026)
+
+MAA AIME statistics (dynamic report, maa.edvistas.com)
+  https://maa.edvistas.com/eduview/report.aspx?mode=6&r637=&view=1561   retrieved 22 and 24 Nov 2026
+  https://maa.edvistas.com/eduview/report.aspx?mode=6&r603=&view=1561   retrieved 24 Nov 2026
+  Both addresses returned to the authors: AIME II, 2026 (school year 2025/2026); 673 students (228 schools);
+  mean 6.55; median 6.00; quartile scores 3.00 and 9.00; standard deviation 3.90. Per-score counts are not in
+  the page text.
+  AIME I, 2026 (4,747 students; mean 6.26; median 6; quartile scores 4 and 9) is a referee's round-3 retrieval
+  (address ...r832=&view=1561 in round 4) and was NOT reproduced by the authors. In round 4 the same referee
+  reports that both addresses returned AMC 12 B. The report is dynamic; these are records of what it returned
+  on the dates shown, not archived copies. No form-labeled export could be archived.
+  The 2025 form means and the 2022-2024 form means are from a secondary tabulation.
+
+ARC Prize Foundation, leaderboard data   https://arcprize.org/media/data/leaderboard/v2.json
+  retrieved 24 Nov 2026 (file field generatedAt: 2026-11-20). Record: model openai-gpt-6-1-sol-max,
+  dataset v2_Semi_Private, score 0.9416667, cost per task 0.25374978 USD. Replaces the secondary price listing
+  used in v7 and v8. Output tariff 10 USD per million tokens: arcprize.org/results/openai-gpt-6-1-sol (22 Nov 2026).
+
+ARC Prize Foundation, scoring code   github.com/arcprize/arc-agi-benchmarking, commit 78f2d3e,
+  src/arc_agi_benchmarking/scoring/scoring.py   retrieved 24 Nov 2026: task score = pairs solved / pairs,
+  averaged over tasks.
+
+ARC-AGI-2 human testing data (huggingface.co/datasets/arcprize/arc_agi_2_human_testing)
+  NOT retrieved by the authors (host unreachable from the build environment). All human aggregates are the
+  referee's, from revision 83ef59f157465abdc6f858233ec796bdc485f676, file test_pair_attempts.csv,
+  SHA-256 d13f1a05580285a04f6bba4dafefdc4fd81a45014c134f6625d1ab625d7deea5 (hash as reported by the referee).
+  Script: arc_human_aggregation.py (rounds 3 and 4), not run by the authors.
+
+Yang & Armour, arXiv:2610.14389v1   checked 24 Nov 2026: Section 4 and Appendices A.3-A.4 (measurement window:
+  first 10% and last 15% of the active interval trimmed; continuous batching, chunked prefill, prefix caching;
+  harness startup and CPU-side scoring excluded; 60 items x 4 seeds; years pooled by averaging scores and
+  summing energies); Appendix B.2 (per-correct statistic; 12-36x spreads within five-point accuracy bands);
+  Figure 12, right panel (lower envelope of energy against accuracy); Appendix C.1 (single-request replay,
+  2.9-18.5x, geometric mean 6.6x).
+
+Luo et al., arXiv:2609.29707   checked 24 Nov 2026: system power from 1 Hz BMC/IPMI telemetry; GPU energy from
+  board counters.
+
+Epoch AI, "What did it take to train Grok 4?"   inputs (246 million H100-hours, 700 W, 2.03x non-GPU multiplier,
+  PUE 1.2, three quarters of peak) read from search-result excerpts of the Analysis / Power text, 24 Nov 2026;
+  the full page was not retrieved.
+
+Woo, Scientific Reports 15:39182 (2025), doi:10.1038/s41598-025-24658-5   author confirmed 24 Nov 2026.
+Cheung et al., arXiv:2505.04521   32.72x is a mean over 12 tasks in an LLM-assisted workflow (checked 24 Nov
+  2026). The proceedings DOI 10.1145/3711919.3728678 is as given by a referee; its page was not retrievable.
+
+Training sources checked in round 3 (24 Nov 2026): Luccioni, Viguier & Ligozat, JMLR 24 (BLOOM); DeepSeek-V3
+  arXiv:2412.19437 Table 1; Epoch AI R&D-vs-training (spending shares 9.6%, 12.3%, 22.6%); GDPval
+  arXiv:2510.04374v1 footnote 6; GLM-4.7 release 22 Dec 2025.
+
+Added for v16 (retrieved 24 Nov 2026), Sections 7.4 and 7.5:
+Koomey & Naffziger, IEEE Spectrum (2015)   doubling of peak-output efficiency about every 2.7 years; a hundredfold in
+  18 years. The 1.6-year pre-2000 doubling and the role of the end of voltage scaling are from Koomey's own summaries.
+Epoch AI, "Trends in machine learning hardware" (9 Nov 2023)   FLOP/s per W doubling every 3.0 [2.7; 3.3] years for
+  ML GPUs; memory bandwidth every ~4 years. Epoch AI Data Insight (23 Oct 2024): leading hardware 40% per year.
+Epoch AI, "LLM inference prices have fallen rapidly but unequally across tasks"   9x to 900x per year (summary).
+Gundlach, Lynch, Mertens & Thompson, arXiv:2511.23455   5x to 10x per year for frontier models (abstract).
+Emberson & Roodman, "The plunging price of thought", Epoch AI, 22 Sep 2026   13x per year average; 75x per year at
+  debut; 4.7x per year two years later; pricing explanation for the slowing. Page fetched.
+Hasenstaub, Otte, Callaway & Sejnowski, PNAS 107(27):12329-12334 (2010)   abstract.
+Horowitz, ISSCC 2014, pp. 10-14   45 nm energies (32b FP multiply 3.7 pJ, 32b DRAM read 640 pJ) read from a
+  secondary tabulation that credits the paper; the paper's own table was not opened.
+Dettmers & Zettlemoyer, arXiv:2212.09720   4-bit optimal at fixed model bits; reverses at 3 bits (abstract/PDF text).
+Ma et al., arXiv:2402.17764 (BitNet b1.58); Liu et al., ParetoQ, NeurIPS 2025, arXiv:2502.02631   abstracts.
+Vaccaro, Almaatouq & Malone, Nat. Hum. Behav. 8:2293-2303 (2024)   106 experiments, 370 effect sizes; abstract and
+  the authors' institutional summary.
+
+Added for v17 (retrieved 25 Nov 2026), Section 7.4:
+TSMC technology page (advanced technology for HPC)   N7 vs N16: 55% power saving; N2P vs N3E: 36%; A16 vs N2P:
+  15-20%; A14 vs N2: up to 30% at the same speed. Read from search-result excerpts of the page.
+Shilov, AnandTech, 22 May 2024, and earlier AnandTech / Tom's Hardware tables   N5 vs N7: -30%; N3 vs N5: -25-30%;
+  N2 vs N3E: -25-30%; volume dates N5 Q2 2020, N3 H2 2022, N2 H2 2025; A14 in 2028 (Tom's Hardware).
+Strata (Niko1221/Strata), "Running a 125-Billion-Parameter Model on a Normal PC", Sept 2026   125B total / ~6B
+  active; 24,576 experts, ~2% of expert weights per token; ~4,500 experts cached on a 12 GB card; hit rate ~72%
+  with the adaptive cache; decode ~94.6 tok/s at 4K falling to ~56 at 262K. Read from a secondary summary
+  (llamabuilds.ai guide); the report itself was not opened. Authors' own measurements.
+Dennard et al., IEEE JSSC 9(5), 1974   cited for constant-field scaling; not retrieved.
+The limit of quantization is printed as 1.58 bits (ternary, arXiv:2402.17764), as confirmed by the author.
+Koomey & Naffziger and Epoch AI hardware trends are now cited only as past trends, not as forecasts.
+
+Added for v18 (retrieved 25 Nov 2026), Section 7.4:
+Unsloth, "Run DeepSeek-R1 Dynamic 1.58-bit" (27 Jan 2025)   671B model, 720 GB to 131 / 158 / 183 / 212 GB at
+  1.58 / 1.73 / 2.22 / 2.51 bits. Unsloth Dynamic 3.0 documentation: sharp drop from UD-Q2_K_XL to UD-IQ2_S;
+  1-bit not for agentic use or tool calling; dynamic 4- and 5-bit "generally lossless". Search-result excerpts.
+Ma et al., BitNet b1.58 2B4T technical report, arXiv:2504.12285   native ternary model at 2B parameters, on par
+  with full-precision models of similar size (abstract).
+OpenAI gpt-oss model card, arXiv:2508.10925, Section 2.1   MoE weights in MXFP4, 4.25 bits per parameter; 116.8B
+  total and 5.1B active parameters.
+Process fit: production dates 2015.5 (16 nm), 2018.3 (7 nm), 2020.3 (5 nm), 2022.9 (3 nm), 2025.9 (2 nm) are
+  assumed from the cited announcements; power reductions are midpoints of advertised ranges.
+
+Added for v20 (25 Nov 2026), in answer to the sixth-round report:
+Sengupta, Stemmler, Laughlin & Niven, PLoS Comput. Biol. 6(7):e1000840 (2010); Dao et al., FlashAttention,
+  arXiv:2205.14135; Leviathan, Kalman & Matias, arXiv:2211.17192; Mozannar & Sontag, arXiv:2006.01862.
+  Cited on the referee's links for the statements the referee attributes to them. Not opened for this revision.
+The sixth-round report (generated with ChatGPT) supplied the sensitivity fits, the hyperbolic alternative, the
+  comparator-specific thresholds and the break-even inequality; all are recomputed in fit_process.py.
+
+Added for v24 (28 Nov 2026), Section 8 (future work: an intrinsic test):
+Esser et al., PNAS 113(41):11441-11446 (2016)   1,200-2,600 frames/s at 25-275 mW, >6,000 frames/s per W (abstract).
+Blouw et al., NICE 2019, arXiv:1812.01739   energy per inference: CPU 6.3, GPU 29.8, Jetson TX1 5.6, Movidius 1.5,
+  Loihi 0.27 mJ; accuracy 92.7% (93.8% on Loihi). Table read from the PDF.
+Pei et al., Nature 572:106-111 (2019)   hybrid chip supporting spiking and non-spiking networks (abstract).
+Modha et al., Science 382:329-335 (2023)   25x frames/s per W on ResNet-50 against a GPU at comparable 12 nm (abstract).
+Davidson & Furber, Front. Neurosci. 15:651141 (2021)   ANN 12E per target neuron, SNN 7E per spike; break-even about
+  1.72 spikes per transmitted value; SpiNNaker2 22 nm post-layout energies. Page read.
+Dampfhoffer et al., IEEE TETCI (2023)   0.15-1.38 spikes per synapse per inference (abstract). Volume and pages from memory.
+Lemaire et al., arXiv:2210.13107   6 to 8 times more efficient on CIFAR-10, GSC, NCARS (abstract excerpt). Title and
+  author list from memory.
+Yan, Bai, Tang & Wong, arXiv:2409.08290 (v1 2024, v3 2026)   v1: SNN at 69% of optimized ANN energy at 94.18% on
+  CIFAR-10; v3: SNN/QNN energy ratio 0.594-0.872 and 1.316-2.282 across 12 VGG16 configurations; ratios 1.406
+  (CIFAR-10) and 1.635 (CIFAR-100) at T=5. Excerpts of the HTML and PDF.
+Abreu et al., arXiv:2503.18002   370M-parameter MatMul-free model on Loihi 2; up to 3x throughput, 2x less energy
+  than an edge GPU (abstract).
+Yik et al., Nat. Commun. 16:1545 (2025)   NeuroBench (abstract).
+The one-second viewing time per image in Section 8.3 is assumed.
+
+Added for v25 (28 Nov 2026), Section 8 rebuilt around the minimal biological circuit:
+Attwell & Laughlin (2001)   3.42e8 ATP/s per neuron and 1.02e8 ATP/s per glial cell for resting potentials (quoted in
+  Georgiev et al., arXiv:2009.10615, which was read); 1.64e5 ATP per vesicle released (BioNumbers 108667, citing p. 1138);
+  abstract shares 47/34/13/3% read at PubMed. The paper itself was not opened.
+Howarth, Gleeson & Attwell, JCBFM 32(7):1222-1232 (2012)   cerebral cortex signalling shares at 4 Hz: postsynaptic
+  receptors 50%, action potentials 21%, resting potentials 20%, presynaptic release 5%, recycling 4% (abstract).
+  The PMC full text was not reachable (browser check). The 1.2e8 ATP per action potential is back-calculated by us
+  from the 21% and 20% shares and the resting figure above; it is not a number printed in that paper as far as we read.
+Harris, Jolivet & Attwell, Neuron 75 (2012)   UCL repository PDF read: housekeeping 25% of total; 8,000 synapses per
+  neuron; release probability 0.25-0.5; about 4.5e8 ATP for an action potential and its synaptic events (figure legend,
+  text extraction imperfect).
+Herculano-Houzel, PLoS ONE 6(3):e17514 (2011)   cross-species glucose use per neuron per minute: whole brain 5.79e-9,
+  cerebral cortex 1.50e-8, cerebellum 0.87e-9 umol (PLOS page read). Human-specific values are in table images, not read.
+Stanojevic et al., Nat. Commun. 15:6793 (2024), arXiv:2306.08744   Table 2 read at ar5iv: VGG16 CIFAR10 93.69% at 0.38
+  spikes per neuron, 93.27% at 0.20 with L1; above 90% with 4-bit weights; at most one spike per neuron.
+  Neuron and connection counts (276,490 and 313,201,664) are counted by us from standard VGG-16 layer shapes for 32x32
+  inputs with a 512-to-10 classifier; the paper's exact variant was not checked.
+Cadieu et al., PLoS Comput. Biol. 10(12):e1003963 (2014), arXiv:1406.3284   supporting text read: brain 20 W, macaque
+  ventral stream about 1/40 of a human brain, about 0.5 W; DNN about 400 times less efficient on a 200-350 W GPU.
+Ho-Phuoc, arXiv:1811.07270   human CIFAR-10 accuracy 93.91% +/- 1.52% (secondary summary of the paper; abstract read).
+Thorpe, Fize & Marlot, Nature 381:520-522 (1996)   differential activity from 150 ms (abstract and secondary accounts).
+Andri et al., ChewBaccaNN, arXiv:2005.07137   22 nm; 1.3 uJ at 86.8% and 7.3 uJ at 91.5% on CIFAR-10 (PDF read; whether
+  core-only was not established). Author list from memory.
+Bankman et al., IEEE JSSC 54(1):158 (2019)   3.8 uJ per classification at 86%, 28 nm, 0.9 mW at 237 frames/s (abstract).
+Moons et al., BinarEye, arXiv:1804.05554   14.4 uJ per frame at 86% CIFAR-10, 28 nm (abstract).
+Tonielli et al., arXiv:2601.17523; Golmohammadi, Luboeinski & Tetzlaff, arXiv:2412.05126   ATP-based cost estimators for
+  spiking network models (abstract pages and search excerpts only).
+Lennie (2003)   2.4e9 ATP per spike in human neocortex: carried over from Table 12 of this paper, not re-read.
+Assumed in intrinsic_estimate.py: 2,870 kJ/mol and 32 ATP per glucose; 150 ms window; uniform firing across layers;
+  one vesicle per connection per spike; one glial cell per neuron; one second of looking for the whole-organ row.
+
+Added for v26 and v27 (28 Nov 2026, Asia/Tokyo): Section 8 repositioned as an anecdotal intrinsic comparison, then
+revised after an adversarial review (sources/adversary_review_v26.md; response_to_adversary_review.pdf).
+Section 8 is no longer "future work"; the one-second and 150 ms viewing times are in Section 8.2 and are assumed.
+Andri et al., ChewBaccaNN, arXiv:2005.07137 (ISCAS 2021)   re-read: "power consumption has been evaluated with
+  back-annotated post-layout simulation", 0.4 V with 0.1 V forward body bias; I/O estimated separately at 21 pJ/bit;
+  whether 1.3 and 7.3 uJ include I/O is not stated; text gives 86.6% and the table 86.8% for the smaller network.
+  Comparison table: Bankman 28 nm 86.05% 3.8 uJ; BinarEye 28 nm 86.05% 14.4 uJ; Knag et al. 10 nm 86.05% 5.2 uJ;
+  Valavi et al. 65 nm 83.27% 3.6 uJ. The table does not say which rows are measured or core-only; "measured" for the
+  two 28 nm chips rests on their own abstracts. The Knag row is carried "as listed".
+Esser et al., arXiv:1603.08270 (PDF read)   CIFAR-10, one chip (4,042 cores): 83.41%, 1,249 frames/s, 204.4 mW,
+  6,108.6 frames/s per W; the 89.32% network (31,492 cores) was run in simulation and has no power figure; sensors,
+  transduction and off-chip communication are excluded.
+Lennie, Current Biology 13:493-497 (2003), author's PDF read   spike 2.4e9 ATP, "3.3 times more than in rat"; resting
+  potential 8.6e8 ATP/s per human neuron and about 3.1e8 per astrocyte; the conclusion says resting potentials cost
+  2.6 times as much; 17,500 synapses per neuron, 50% failure rate.
+Horowitz (2014)   0.03 pJ for an 8-bit addition at 45 nm: from the same table as the 3.7 pJ and 640 pJ figures cited
+  in Section 7.4; not re-read for this revision.
+Not verified by us and therefore not printed: the reviewer's figures from memory (ResNet-20 size, 10-50 TOPS/W for
+  4-bit accelerators, operation counts of the simulated design's networks, Bankman's I/O energy, the source network's
+  exact layer list). Later arXiv versions of Yan et al. (2409.08290) were not read; its numbers remain those logged.
+Golmohammadi et al. removed from the bibliography: its abstract does not mention an ATP estimator.
+Assumed in intrinsic_estimate.py (v27): 2,870 kJ/mol and 32 ATP per glucose; base window 150 ms; uniform firing; one
+  vesicle per connection per spike in the base cases; one glial cell per neuron; housekeeping scales with resting cost
+  between rodent and human; 86 billion neurons and 20 W for the brain.
+
+v28 (29 Nov 2026, Asia/Tokyo): the intrinsic comparison moved ahead of the conjecture (now Section 7; the discussion is
+Section 8). No source was added or re-read and no number changed. consistency_check_v28.pdf records the check.
+
+v29 (30 Nov 2026, Asia/Tokyo): revision after the referee report on v28 (sources/referee_report_v28.pdf).
+  Retrieved 30 Nov 2026:
+  - github.com/IBM/equivalent-training-ReLUnetwork-SNN, commit 079607fa939ac2bdf32814735f62b79950330fef (11 Nov 2024):
+    main.py, CIFAR branch: layers2D = [64,64,pool,128,128,pool,256,256,256,pool,512,512,512,pool,512,512,512,pool],
+    layers1D = [512], 3x3 kernels, padding 'same'. No trained weights in the repository; its README points to
+    github.com/geifmany/cifar-vgg for the pretrained ReLU network. Not run by us.
+  - github.com/jcpeterson/cifar-10h, data/cifar10h-raw.zip -> cifar10h-raw.csv (43,364,034 bytes): 2,571 annotators,
+    539,910 trials of which 25,710 attention checks. cifar10h_window.py computes cifar10h_window.json from it.
+    The file itself is not redistributed here.
+  - pulp-platform.org/docs/isscc2023/isscc2023_marsellus_fconti.pdf (ISSCC 2023 slides, paper 22.1): ResNet-20/CIFAR-10,
+    mixed precision, "CONV layers (no ADD)"; 12 uJ/frame at 0.5 V (1000 fps), 20 uJ/frame at 0.65 V + ABB (4000 fps),
+    28 uJ at 0.8 V. arXiv:2305.08415 (JSSC 59(1):128-142, 2024): accuracy 92.4% -> 92.2% after quantization; about
+    21 uJ at 0.65 V + ABB; off-chip memory accesses modelled analytically. Read through a text extraction of the PDFs.
+  - discovery-pp.ucl.ac.uk/1368741/1/1368741.pdf (Harris, Jolivet, Attwell 2012, Neuron 75:762): 1.64e5 ATP per
+    vesicle; about 4.5e8 ATP per action potential with its downstream synaptic events; about 3e6 ATP per 2.5 ms on
+    resting potentials and housekeeping; housekeeping 25% of total; release probability 0.25 in the worked example.
+  - ar5iv.labs.arxiv.org/html/2306.08744 (Stanojevic et al., preprint): Table 2: CIFAR10 93.69 at 0.38 and 93.27 at
+    0.20 (L1); CIFAR100 72.24 +- 0.06 at 0.38 and 72.20 +- 0.04 at 0.24 (L1); no spike for a zero pixel; 4-bit weights
+    or 16 time steps per layer each give above 90% after fine-tuning, tested separately.
+  Not retrieved (automated access refused): PMC full texts of Howarth et al. 2012 and Attwell & Laughlin 2001.
+  Assumptions added in v29: 150 ms is a hypothetical occupancy; responses over 10 s in CIFAR-10H are interruptions;
+  four boutons traversed per expected release (release probability 0.25); the input cells are the sensor and carry no
+  neuron charge; pooling carries no neuron charge.
+
+v30 (30 Nov 2026, Asia/Tokyo): K. Takahashi and Y. Hayashi, "Thermodynamic Limits of Physical Intelligence",
+  arXiv:2602.05463v2 [cs.LG], 20 Jul 2026, 16 pages, supplied by the author of this paper as a PDF and read in full
+  (not redistributed here). Used: the two bits-per-joule metrics; Section 1.1 (accounting conventions); Corollary 1
+  (closed-cycle benchmark, Q_diss >= k_B T ln2 * Delta I when Delta S_sys = 0); Proposition 1 (decoupling in an open
+  boundary); Remark 2 (quasi-static limit takes diverging time); Section 5.1 (reporting checklist); the Pythia worked
+  example (about 0.1 bits/J marginal, GPU-compute boundary, N = 1e9 evaluation tokens); 1/(k_B T ln2) = 3.5e20 bits/J
+  at 300 K. Its introduction repeats the contrast of megawatt-hours with the 20 W of a brain.
+  landauer_scale.py: the conversion of this paper's results to joules per bit is ours (Fano bound for CIFAR-10 label
+  information; log2(1000) bits as the ceiling of an AIME answer); temperatures 310 K (tissue) and 300 K (silicon), assumed.
+  Levy & Calvert's "about 1e8 times Landauer per bit" and Karbowski's "about 1e5 kT per bit" were already in
+  Appendix A of the paper; a search result on 30 Nov 2026 showed the preprint of the former stating a factor of 1e8.
+
+v31 (1 Dec 2026, Asia/Tokyo): revision after the referee report on v30 (sources/referee_report_v30.pdf).
+  No new retrievals. cifar10h_information.py recomputes, from the CIFAR-10H raw trial file retrieved for v29, the
+  10x10 confusion matrix of the 510,830 retained decisions (attention checks and responses over 10 s excluded), its
+  plug-in mutual information, and a two-way bootstrap (participants and images, 2000 draws, seed 20261201). The
+  plug-in bias is about 1e-4 bits at this sample size and is not corrected.
+  label_information.py replaces landauer_scale.py: two-sided bounds on energy per bit of label information (Fano
+  bound and entropy ceiling), the unit-robustness factor log2(10)/L(q0), AIME under a credited-payload convention.
+  Checked again in the supplied PDF of arXiv:2602.05463v2: Pythia 410M and 1B, LAMBADA perplexities 10.83 and 7.92,
+  N = 1e9 evaluation tokens, estimated training energies 2.9e9 J and 7.3e9 J, about 0.10 bits/J.
+  Added references: C. H. Bennett (1973), IBM J. Res. Dev. 17:525; Cover & Thomas (2006) for Fano's inequality.
+  Withdrawn from v30: a shared lower bound as support for the conjecture's form; the inference from event prices to
+  thermodynamic overheads; the factorization E = c B k_B T ln2; AIME on the axis of label information.
+
+v32 (1 Dec 2026, Asia/Tokyo): self-review of v31 (self_review_v31.pdf). No retrievals and no change of any number.
+  Twelve claim-level inconsistencies between the front of the paper and its body were fixed (make_v32.py).
+  selfreview.py traces the numbers of the abstract, introduction and conclusion to the body; its output on v32 is
+  selfreview_v32.txt. arxiv_abstract_v32.txt is a 1,831-character abstract for the arXiv metadata field
+  (assumption: that field is limited to 1,920 characters; check at submission).
+
+v33 (4 Dec 2026, Asia/Tokyo): wording only (make_v33.py). No retrievals and no change of any number.
+  The refutation of the conjecture and of the silicon forecast is stated as a condition, with the statement that no
+  refutation has been proposed and that none of the evidence in the paper meets a condition: introduction, the
+  conjecture at a glance (column head "Condition that would refute it"), Sections 8.2.8 and 8.4, the limitations
+  and Appendix G. The refutations that the paper makes, of the strong hypotheses of Table 1 by counterexample, are
+  unchanged. The abstract is unchanged, so arxiv_abstract_v32.txt still applies. consistency_v33.py: 44 checks.

@@ -1,0 +1,68 @@
+{
+ "horizon": {
+  "dbl3": 11.945557959869221,
+  "pct40": 8.20278655899931,
+  "decade_dbl3": 10.079368399158986,
+  "decade_40": 28.925465497599983,
+  "yr_dbl3": 1.2599210498948732,
+  "koomey_old": 82.67772301057555,
+  "koomey_new_100x": 17.93841171239176
+ },
+ "after10": {
+  "lo": 0.01567558538818597,
+  "hi": 0.5208659701770655
+ },
+ "precision": {
+  "fp32_fp8": 4.0,
+  "fp8_4bit": 2.0,
+  "fp8_ternary": 5.04743802857166
+ },
+ "moe": {
+  "active": 0.05514157973174367,
+  "factor": 18.135135135135137
+ },
+ "hybrid_S": {
+  "machine_only": 9.068,
+  "human_only": 1.0,
+  "hybrid": 0.7796666666666666,
+  "gain_vs_best": 1.2825994014536128,
+  "gain_vs_machine": 11.63061137238136,
+  "gain_vs_human": 1.2825994014536128,
+  "human_tasks": 4
+ },
+ "hybrid_L": {
+  "machine_only": 0.7501666666666668,
+  "human_only": 1.0,
+  "hybrid": 0.2651666666666667,
+  "gain_vs_best": 2.8290383406662474,
+  "gain_vs_machine": 2.8290383406662474,
+  "gain_vs_human": 3.771213073538654,
+  "human_tasks": 1
+ },
+ "price": {
+  "ratio_debut_to_later": 15.957446808510637,
+  "later_vs_hw": [
+   3.7301587301587302,
+   3.3571428571428577
+  ]
+ },
+ "fig_hybrid_S": {
+  "people": 1.0,
+  "machines": 9.068,
+  "combined": 0.7796666666666666,
+  "to_people": [
+   "AIME 2022-24, lone stream",
+   "SWE-bench Verified, lone agent",
+   "SWE-bench Lite",
+   "FrontierMath"
+  ]
+ },
+ "fig_hybrid_L": {
+  "people": 1.0,
+  "machines": 0.7496666666666667,
+  "combined": 0.26466666666666666,
+  "to_people": [
+   "SWE-bench Verified, lone agent"
+  ]
+ }
+}

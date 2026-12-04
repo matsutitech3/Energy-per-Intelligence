@@ -1,0 +1,25 @@
+{
+ "fig_hybrid_S": {
+  "people": 1.0,
+  "machines": 9.068,
+  "combined": 0.7796666666666666,
+  "to_people": [
+   "AIME 2022-24, lone stream",
+   "SWE-bench Verified, lone agent",
+   "SWE-bench Lite",
+   "FrontierMath"
+  ],
+  "budget": 0.22033333333333338,
+  "q_breakeven": 0.025895165713390275
+ },
+ "fig_hybrid_L": {
+  "people": 1.0,
+  "machines": 0.7496666666666667,
+  "combined": 0.26466666666666666,
+  "to_people": [
+   "SWE-bench Verified, lone agent"
+  ],
+  "budget": 0.48500000000000004,
+  "q_breakeven": 0.3974323955203497
+ }
+}
