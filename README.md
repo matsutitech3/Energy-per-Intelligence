@@ -38,6 +38,7 @@ The same poster as an editable file: [poster/Energy_per_Unit_of_Intelligence_pos
 | `make_fig*.py`, other `numbers_*.json` | Scripts that draw the figures, and the numbers they write |
 | `tables_v*.py`, `consistency_v33.py`, `selfreview.py` | Checks of the numbers and claims in the paper against the scripts |
 | `sources/RETRIEVALS.txt` | Dated record of what was retrieved from sources that change |
+| `LICENSE` | CC0 1.0 Universal public-domain dedication |
 | `MANIFEST.sha256` | SHA-256 of every file in this repository |
 
 ## Rebuild and check
@@ -57,6 +58,14 @@ Run the check after the build: it reads the log and the `.aux` file that the bui
 - **Raw third-party data.** The CIFAR-10H trial file and the ARC-AGI-2 human records are not redistributed. The two CIFAR-10H scripts take the path of the raw file as their argument; their outputs are included, so the paper rebuilds without it. Addresses are in the paper's reference list.
 - **Referee reports and the responses to them.** The paper mentions them, and `sources/RETRIEVALS.txt` names them; they are not included here.
 - **Earlier drafts.**
+
+## License
+
+[![CC0 1.0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+To the extent possible under law, Satoshi Matsuoka has waived all copyright and related or neighboring rights to this work: the paper, its figures, the poster, the scripts and the data files in this repository. It is dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/); the full text is in [`LICENSE`](LICENSE). You may copy, modify, distribute and use it, including commercially, without asking permission. Citation is appreciated and is not a condition.
+
+The dedication covers the author's own work. It does not extend to third-party material that the paper cites or that the scripts read, such as the CIFAR-10H trial file and the ARC-AGI-2 human records, which stay under their own terms and are not included here.
 
 ## Use of AI tools
 
